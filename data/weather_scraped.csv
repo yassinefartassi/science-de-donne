@@ -1,0 +1,27 @@
+date,weather_condition,rain,temperature,temperature_raw,country,city,scraped_at_utc
+15:00,Scattered clouds.,0,17.0,17 °C,Morocco,Casablanca,
+"14:00 Fri, 16 Jan",Broken clouds.,0,13.0,13 °C,Morocco,Casablanca,
+02:00,Cool.,0,12.0,12 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+01:00,Cool.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+00:00,Cool.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+"23:00 Thu, 15 Jan",Cool.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+18:00,Clear.,0,15.0,15 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+21:00,Cool.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+20:00,Clear.,0,14.0,14 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+19:00,Clear.,0,15.0,15 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+03:00,Cool.,0,12.0,12 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+22:00,Cool.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+04:00,Cool.,0,12.0,12 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+"15:00 Fri, 16 Jan",Broken clouds.,0,15.0,15 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+06:00,Cool.,0,12.0,12 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+07:00,Clear.,0,11.0,11 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+08:00,Scattered clouds.,0,11.0,11 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+09:00,Partly sunny.,0,12.0,12 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+10:00,Partly sunny.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+11:00,Scattered clouds.,0,14.0,14 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+12:00,Scattered clouds.,0,15.0,15 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+13:00,Broken clouds.,0,14.0,14 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+14:00,Broken clouds.,0,13.0,13 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+17:00,Clear.,0,16.0,16 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+05:00,Cool.,0,12.0,12 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
+16:00,Scattered clouds.,0,16.0,16 °C,Morocco,Casablanca,2026-01-16T15:11:25.778028+00:00
